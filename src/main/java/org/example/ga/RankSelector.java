@@ -1,7 +1,5 @@
 package org.example.ga;
 
-import java.lang.*;
-import java.util.*;
 public class RankSelector implements Selector
 {
 	private int pos;

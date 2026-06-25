@@ -1,6 +1,7 @@
 package org.example.ga;
 
-import java.util.*;
+import java.util.Random;
+import java.util.Vector;
 
 public class UniformCrossover implements SexualCrossover
 {

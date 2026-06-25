@@ -1,6 +1,6 @@
 package org.example.ga;
 
-import java.util.*;
+import java.util.Random;
 
 public class SectMutator implements Mutator
 {

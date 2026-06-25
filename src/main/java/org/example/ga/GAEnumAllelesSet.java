@@ -5,7 +5,9 @@ package org.example.ga;
 //If you call the allele member function with no argument,
 //the allele set picks randomly from the alleles it contains
 //and returns one of them
-import java.util.*;
+
+import java.util.Random;
+import java.util.Vector;
 public class GAEnumAllelesSet
 {
 	private Random rnd = new Random();

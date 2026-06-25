@@ -1,6 +1,6 @@
 package org.example.ga;
 
-import java.util.*;
+import java.util.Vector;
 public class VectorGenome extends Genome
 {
 	private Vector genes;
