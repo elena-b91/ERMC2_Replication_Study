@@ -1,0 +1,11 @@
+file,AssertionRoulette,SensitiveEquality,EagerTest,MysteryGuest,ResourceOptimism,IndirectTesting
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/RankSelector_ESTest.java,0,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/GAAlgorithm_ESTest.java,1,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/GAUtilities_ESTest.java,1,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/VectorGenome_ESTest.java,1,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/GAEnumAllelesSet_ESTest.java,1,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/VectorAllelesGenome_ESTest.java,0,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/Genome_ESTest.java,0,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/UniformCrossover_ESTest.java,0,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/SectMutator_ESTest.java,0,0,0,0,0,0
+/Users/elenabotnaru/Desktop/Desktop/ERMC/Exam_as_project/ERMC2_Replication_Study/evosuite-tests/org/example/ga/Population_ESTest.java,1,0,0,0,0,0
